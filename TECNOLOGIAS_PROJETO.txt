@@ -1,0 +1,126 @@
+TECNOLOGIAS UTILIZADAS NO PROJETO PROLINK SOCIAL
+================================================
+
+FRAMEWORK PRINCIPAL
+------------------
+- Next.js 14.2.16 (Framework React com App Router)
+- React 18 (Biblioteca de interface de usuário)
+
+LINGUAGEM DE PROGRAMAÇÃO
+-----------------------
+- TypeScript 5 (Tipagem estática para JavaScript)
+
+ESTILIZAÇÃO E DESIGN
+-------------------
+- Tailwind CSS 3.4.17 (Framework CSS utilitário)
+- CSS3 (Folhas de estilo)
+- PostCSS 8.5 (Processador CSS)
+- Autoprefixer 10.4.20 (Prefixos CSS automáticos)
+- Tailwind Merge 2.5.5 (Utilitário para classes CSS)
+- Tailwind CSS Animate 1.0.7 (Animações CSS)
+- Geist 1.3.1 (Fonte personalizada)
+
+COMPONENTES DE INTERFACE
+------------------------
+- Radix UI (Sistema de componentes acessíveis)
+
+BIBLIOTECAS DE COMPONENTES
+-------------------------
+- shadcn/ui (Sistema de design baseado em Radix UI)
+- Class Variance Authority 0.7.1 (Utilitário para variantes de classes)
+- clsx 2.1.1 (Utilitário para classes CSS condicionais)
+- cmdk 1.0.4 (Interface de linha de comando)
+- input-otp 1.4.1 (Componente para códigos OTP)
+- vaul 0.9.9 (Componente de drawer)
+- sonner 1.7.4 (Sistema de notificações toast)
+
+ÍCONES E VISUALIZAÇÃO
+--------------------
+- Lucide React 0.454.0 (Biblioteca de ícones)
+- Recharts 2.15.4 (Biblioteca de gráficos)
+- Particles.js 2.0.0 (Efeitos de partículas)
+
+FORMULÁRIOS E VALIDAÇÃO
+----------------------
+- React Hook Form 7.60.0 (Gerenciamento de formulários)
+- @hookform/resolvers 3.10.0 (Resolvedores para React Hook Form)
+- Zod 3.25.67 (Validação de schemas)
+
+BANCO DE DADOS E BACKEND
+-----------------------
+- Supabase (Backend-as-a-Service)
+
+AUTENTICAÇÃO E SEGURANÇA
+-----------------------
+- Supabase Auth (Sistema de autenticação)
+- Middleware (Proteção de rotas)
+
+TEMAS E PERSONALIZAÇÃO
+---------------------
+- next-themes 0.4.6 (Gerenciamento de temas)
+- CSS Variables (Variáveis CSS para temas)
+
+UTILITÁRIOS E FERRAMENTAS
+------------------------
+- date-fns 4.1.0 (Manipulação de datas)
+- dotenv 17.2.3 (Variáveis de ambiente)
+- react-day-picker 9.8.0 (Seletor de datas)
+- react-image-crop 11.0.10 (Editor de imagens)
+- react-resizable-panels 2.1.7 (Painéis redimensionáveis)
+- embla-carousel-react 8.5.1 (Carrossel de imagens)
+
+ANALYTICS E MONITORAMENTO
+------------------------
+- @vercel/analytics 1.3.1 (Analytics da Vercel)
+
+FERRAMENTAS DE DESENVOLVIMENTO
+-----------------------------
+- ESLint (Linter de código)
+- TypeScript (Compilador de tipos)
+- PostCSS (Processador CSS)
+- Node.js (Runtime JavaScript)
+- npm/pnpm (Gerenciadores de pacotes)
+
+ARQUITETURA E PADRÕES
+--------------------
+- App Router (Roteamento do Next.js 14)
+- Server Components (Componentes do servidor)
+- Client Components (Componentes do cliente)
+- Middleware (Interceptação de rotas)
+- API Routes (Rotas de API)
+- Static Site Generation (SSG)
+- Server-Side Rendering (SSR)
+- Incremental Static Regeneration (ISR)
+
+FUNCIONALIDADES IMPLEMENTADAS
+----------------------------
+- Sistema de autenticação completo
+- Perfis pessoais e empresariais
+- Feed de posts com interações
+- Sistema de conexões (rede social)
+- Chat em tempo real
+- Plataforma de vagas de emprego
+- Sistema de candidaturas
+- Stories (histórias temporárias)
+- Sistema de notificações
+- Configurações de privacidade
+- Sistema de busca
+- Upload e edição de imagens
+- Responsividade mobile
+- Modo escuro/claro
+
+TECNOLOGIAS DE DEPLOY
+--------------------
+- Vercel (Plataforma de deploy)
+- GitHub (Controle de versão)
+- Supabase Cloud (Banco de dados em nuvem)
+
+SEGURANÇA E PERFORMANCE
+----------------------
+- Row Level Security (RLS)
+- HTTPS obrigatório
+- Validação de dados
+- Otimização de imagens
+- Lazy loading
+- Code splitting
+- Bundle optimization

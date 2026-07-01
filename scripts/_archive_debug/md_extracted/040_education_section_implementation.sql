@@ -1,0 +1,15 @@
+-- =====================================================
+-- Extraído de: EDUCATION_SECTION_IMPLEMENTATION.md
+-- =====================================================
+-- Execute este script no Supabase SQL Editor
+
+- id (uuid, PK)
+- user_id (uuid, FK para auth.users)
+- institution (text, NOT NULL)
+- course_name (text, NOT NULL)
+- course_level (text, NOT NULL)
+- is_completed (boolean, DEFAULT false)
+- completion_date (date, opcional)
+- modality (text, NOT NULL)
+- description (text, opcional)
+- created_at, updated_at (timestamps)

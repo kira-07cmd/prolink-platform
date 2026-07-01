@@ -1,0 +1,17 @@
+-- =====================================================
+-- Extraído de: EXECUTE_EXPERIENCES_UPDATE.md
+-- =====================================================
+-- Execute este script no Supabase SQL Editor
+
+- id (uuid, PK)
+- user_id (uuid, FK)
+- position (text)
+- company_name (text)
+- start_date (date)
+- end_date (date)
+- is_current (boolean)
+- summary (text) -- renomeado de description
+- location (text)
+- industry (text) -- NOVO
+- skills (text[]) -- NOVO
+- created_at, updated_at (timestamps)

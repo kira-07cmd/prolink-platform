@@ -1,0 +1,17 @@
+-- =====================================================
+-- Extraído de: EXPERIENCE_SECTION_IMPLEMENTATION.md
+-- =====================================================
+-- Execute este script no Supabase SQL Editor
+
+- id (uuid, PK)
+- user_id (uuid, FK para auth.users)
+- company_name (text, NOT NULL)
+- position (text, NOT NULL)
+- industry (text, NOT NULL)
+- location (text, opcional)
+- start_date (date, NOT NULL)
+- end_date (date, opcional)
+- is_current (boolean, DEFAULT false)
+- summary (text, NOT NULL)
+- skills (text[], DEFAULT '{}')
+- created_at, updated_at (timestamps)
